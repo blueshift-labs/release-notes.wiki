@@ -1,1 +1,2 @@
-Highlights from September
+Highlights from September.
+Edited!!
